@@ -1,0 +1,37 @@
+product_id,product_name,category,sub_category,unit_cost,unit_price
+P1028,Paper Clips (Box),Office Supplies,Fasteners,2.04,3
+P1009,Laser Printer,Technology,Machines,147.42,189
+P1023,Sticky Notes Pack,Office Supplies,Paper,4.32,6
+P1019,Desk Lamp LED,Furniture,Furnishings,16.8,24
+P1011,Webcam HD,Technology,Accessories,34.3,49
+P1024,Spiral Notebook,Office Supplies,Paper,2.88,4
+P1017,Bookcase Oak,Furniture,Bookcases,95.2,119
+P1029,Binder 3-Ring,Office Supplies,Binders,5.28,8
+P1004,USB-C Hub,Technology,Accessories,27.3,39
+P1002,Wireless Earbuds,Technology,Accessories,55.3,79
+P1022,A4 Copy Paper (Ream),Office Supplies,Paper,5.04,7
+P1025,Gel Pens (12 pk),Office Supplies,Art,6.3,9
+P1020,Wall Clock,Furniture,Furnishings,12.6,18
+P1026,Permanent Markers,Office Supplies,Art,7.7,11
+P1021,Floor Mat,Furniture,Furnishings,20.3,29
+P1003,Bluetooth Speaker,Technology,Accessories,41.3,59
+P1027,Stapler Heavy Duty,Office Supplies,Fasteners,10.88,16
+P1030,Binder Dividers,Office Supplies,Binders,3.3,5
+P1031,Storage Box,Office Supplies,Storage,14.82,19
+P1012,Executive Office Chair,Furniture,Chairs,158.76,189
+P1032,File Cabinet,Office Supplies,Storage,85.02,109
+P1033,Label Maker,Office Supplies,Appliances,31.2,39
+P1008,Tablet 10in,Technology,Computers,257.14,299
+P1013,Ergonomic Mesh Chair,Furniture,Chairs,125.16,149
+P1005,Wireless Mouse,Technology,Accessories,17.5,25
+P1007,Laptop Air 13,Technology,Computers,644.14,749
+P1035,Envelopes (100),Office Supplies,Envelopes,8.16,12
+P1015,Standing Desk,Furniture,Tables,289.52,329
+P1018,Metal Shelving Unit,Furniture,Bookcases,63.2,79
+P1010,Wi-Fi Router,Technology,Machines,61.62,79
+P1016,Folding Table,Furniture,Tables,69.52,79
+P1001,Smartphone Lite,Technology,Phones,204.18,249
+P1034,Shredder,Office Supplies,Appliances,71.2,89
+P1014,Conference Table,Furniture,Tables,395.12,449
+P1006,Laptop Pro 14,Technology,Computers,859.14,999
+P1000,Smartphone X10,Technology,Phones,409.18,499

@@ -1,0 +1,70 @@
+// =====================================================================
+// measures.dax  |  Paste each measure into Power BI: Modeling > New measure
+// Create a blank table called "_Measures" (Home > Enter data) to keep them tidy.
+// =====================================================================
+
+// ---------- Date table (Modeling > New table) ----------
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "MMM" ),
+    "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Quarter", "Q" & QUARTER ( [Date] )
+)
+// Then: select Month Name > Column tools > Sort by column > Month Number
+//       Mark as date table (Table tools) using the [Date] column.
+
+// ---------- Core KPIs ----------
+Total Revenue = SUM ( order_items[sales] )
+
+Total Profit = SUM ( order_items[profit] )
+
+Profit Margin % = DIVIDE ( [Total Profit], [Total Revenue] )
+
+Total Orders = DISTINCTCOUNT ( order_items[order_id] )
+
+Units Sold = SUM ( order_items[quantity] )
+
+Avg Order Value = DIVIDE ( [Total Revenue], [Total Orders] )
+
+Avg Discount % = AVERAGE ( order_items[discount] )
+
+Active Customers = DISTINCTCOUNT ( orders[customer_id] )
+
+// ---------- Time intelligence ----------
+Revenue LY = CALCULATE ( [Total Revenue], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+
+Revenue YoY % = DIVIDE ( [Total Revenue] - [Revenue LY], [Revenue LY] )
+
+Revenue PM = CALCULATE ( [Total Revenue], PREVIOUSMONTH ( 'Date'[Date] ) )
+
+Revenue MoM % = DIVIDE ( [Total Revenue] - [Revenue PM], [Revenue PM] )
+
+Revenue YTD = TOTALYTD ( [Total Revenue], 'Date'[Date] )
+
+// ---------- Product and category analysis ----------
+Product Revenue Rank =
+RANKX ( ALL ( products[product_name] ), [Total Revenue], , DESC, Dense )
+
+Revenue Share % =
+DIVIDE ( [Total Revenue], CALCULATE ( [Total Revenue], ALL ( products ) ) )
+
+// Use as the colour/flag for loss-making or thin-margin items
+Margin Flag =
+SWITCH (
+    TRUE (),
+    [Profit Margin %] < 0,    "Loss",
+    [Profit Margin %] < 0.10, "Low (<10%)",
+    "Healthy"
+)
+
+// ---------- Discount analysis ----------
+High Discount Lines = CALCULATE ( COUNTROWS ( order_items ), order_items[discount] > 0.2 )
+
+Profit on High Discount = CALCULATE ( [Total Profit], order_items[discount] > 0.2 )
+
+// ---------- Dynamic titles ----------
+Selected Region Title =
+"Performance: " & IF ( ISFILTERED ( customers[region] ), SELECTEDVALUE ( customers[region], "Multiple regions" ), "All regions" )

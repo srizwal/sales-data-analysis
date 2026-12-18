@@ -1,0 +1,19 @@
+{
+  "name": "Sales Analysis Theme",
+  "dataColors": ["#1F3864", "#2E75B6", "#F28E2B", "#59A14F", "#E15759", "#76B7B2", "#B07AA1", "#9C755F"],
+  "background": "#FFFFFF",
+  "foreground": "#262626",
+  "tableAccent": "#1F3864",
+  "good": "#59A14F",
+  "neutral": "#F28E2B",
+  "bad": "#E15759",
+  "textClasses": {
+    "title":   { "fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#1F3864" },
+    "label":   { "fontFace": "Segoe UI", "fontSize": 10, "color": "#404040" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1F3864" }
+  },
+  "visualStyles": {
+    "*": { "*": { "border": [{ "show": true, "color": { "solid": { "color": "#E0E0E0" } } }] } },
+    "page": { "*": { "background": [{ "color": { "solid": { "color": "#F3F5F9" } }, "transparency": 0 }] } }
+  }
+}

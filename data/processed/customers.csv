@@ -1,0 +1,451 @@
+customer_id,customer_name,segment,region,city
+C2123,Customer 124,Consumer,Central,Dallas
+C2138,Customer 139,Corporate,West,Denver
+C2091,Customer 092,Corporate,East,New York
+C2293,Customer 294,Consumer,West,Los Angeles
+C2291,Customer 292,Consumer,West,Los Angeles
+C2338,Customer 339,Consumer,Central,Dallas
+C2220,Customer 221,Consumer,West,Los Angeles
+C2247,Customer 248,Consumer,East,Boston
+C2186,Customer 187,Consumer,Central,Houston
+C2022,Customer 023,Home Office,West,Los Angeles
+C2002,Customer 003,Home Office,Central,Dallas
+C2426,Customer 427,Consumer,East,Philadelphia
+C2070,Customer 071,Consumer,South,Atlanta
+C2028,Customer 029,Consumer,Central,Dallas
+C2258,Customer 259,Consumer,East,Boston
+C2364,Customer 365,Corporate,West,Denver
+C2446,Customer 447,Home Office,West,Seattle
+C2441,Customer 442,Consumer,South,Miami
+C2239,Customer 240,Consumer,East,Boston
+C2363,Customer 364,Consumer,East,Philadelphia
+C2382,Customer 383,Corporate,East,Boston
+C2173,Customer 174,Home Office,East,Boston
+C2004,Customer 005,Consumer,West,Los Angeles
+C2102,Customer 103,Consumer,West,Denver
+C2157,Customer 158,Corporate,West,Seattle
+C2256,Customer 257,Home Office,Central,Houston
+C2242,Customer 243,Consumer,West,Denver
+C2129,Customer 130,Corporate,East,Philadelphia
+C2225,Customer 226,Home Office,East,Boston
+C2228,Customer 229,Corporate,West,Seattle
+C2127,Customer 128,Consumer,East,New York
+C2368,Customer 369,Consumer,Central,Houston
+C2078,Customer 079,Corporate,Central,Houston
+C2252,Customer 253,Consumer,West,Seattle
+C2313,Customer 314,Consumer,West,Denver
+C2193,Customer 194,Home Office,West,Seattle
+C2054,Customer 055,Corporate,East,New York
+C2290,Customer 291,Home Office,West,Denver
+C2263,Customer 264,Consumer,South,Nashville
+C2183,Customer 184,Consumer,East,Philadelphia
+C2211,Customer 212,Corporate,South,Miami
+C2214,Customer 215,Corporate,East,Boston
+C2033,Customer 034,Consumer,East,New York
+C2311,Customer 312,Consumer,West,Denver
+C2217,Customer 218,Consumer,South,Nashville
+C2335,Customer 336,Corporate,East,Philadelphia
+C2379,Customer 380,Corporate,West,Seattle
+C2146,Customer 147,Consumer,Central,Chicago
+C2036,Customer 037,Consumer,East,Philadelphia
+C2080,Customer 081,Corporate,Central,Dallas
+C2165,Customer 166,Consumer,Central,Houston
+C2118,Customer 119,Consumer,East,Boston
+C2180,Customer 181,Home Office,South,Miami
+C2356,Customer 357,Corporate,Central,Dallas
+C2272,Customer 273,Consumer,West,Seattle
+C2051,Customer 052,Consumer,South,Atlanta
+C2182,Customer 183,Corporate,West,Los Angeles
+C2174,Customer 175,Consumer,South,Miami
+C2306,Customer 307,Consumer,East,Philadelphia
+C2416,Customer 417,Consumer,South,Miami
+C2107,Customer 108,Consumer,East,New York
+C2414,Customer 415,Consumer,West,Los Angeles
+C2345,Customer 346,Corporate,East,Boston
+C2284,Customer 285,Corporate,West,Los Angeles
+C2120,Customer 121,Corporate,East,Boston
+C2279,Customer 280,Home Office,East,New York
+C2021,Customer 022,Consumer,East,Philadelphia
+C2295,Customer 296,Home Office,East,Philadelphia
+C2213,Customer 214,Home Office,West,Denver
+C2244,Customer 245,Corporate,South,Atlanta
+C2194,Customer 195,Consumer,Central,Houston
+C2039,Customer 040,Corporate,East,Boston
+C2429,Customer 430,Home Office,East,Philadelphia
+C2024,Customer 025,Corporate,West,Denver
+C2106,Customer 107,Consumer,West,Los Angeles
+C2131,Customer 132,Home Office,East,Boston
+C2076,Customer 077,Consumer,South,Atlanta
+C2027,Customer 028,Consumer,Central,Houston
+C2336,Customer 337,Consumer,Central,Dallas
+C2361,Customer 362,Consumer,West,Los Angeles
+C2400,Customer 401,Consumer,West,Seattle
+C2144,Customer 145,Consumer,West,Seattle
+C2248,Customer 249,Consumer,Central,Houston
+C2048,Customer 049,Corporate,East,Boston
+C2412,Customer 413,Consumer,Central,Dallas
+C2238,Customer 239,Consumer,Central,Houston
+C2391,Customer 392,Consumer,Central,Dallas
+C2257,Customer 258,Consumer,Central,Houston
+C2395,Customer 396,Consumer,South,Nashville
+C2178,Customer 179,Home Office,East,New York
+C2273,Customer 274,Corporate,South,Miami
+C2375,Customer 376,Consumer,West,Denver
+C2339,Customer 340,Home Office,Central,Dallas
+C2209,Customer 210,Corporate,East,Boston
+C2112,Customer 113,Consumer,South,Atlanta
+C2442,Customer 443,Corporate,West,Seattle
+C2285,Customer 286,Consumer,Central,Dallas
+C2191,Customer 192,Consumer,Central,Dallas
+C2423,Customer 424,Consumer,East,Boston
+C2212,Customer 213,Consumer,West,Los Angeles
+C2152,Customer 153,Consumer,South,Atlanta
+C2233,Customer 234,Corporate,East,Philadelphia
+C2110,Customer 111,Consumer,West,Los Angeles
+C2166,Customer 167,Home Office,Central,Dallas
+C2377,Customer 378,Consumer,West,Seattle
+C2296,Customer 297,Home Office,East,Philadelphia
+C2064,Customer 065,Corporate,East,Philadelphia
+C2069,Customer 070,Consumer,South,Nashville
+C2063,Customer 064,Corporate,West,Seattle
+C2322,Customer 323,Consumer,East,Boston
+C2387,Customer 388,Home Office,South,Atlanta
+C2057,Customer 058,Corporate,South,Miami
+C2018,Customer 019,Home Office,West,Los Angeles
+C2275,Customer 276,Consumer,West,Seattle
+C2066,Customer 067,Corporate,East,New York
+C2398,Customer 399,Consumer,West,Seattle
+C2096,Customer 097,Consumer,East,Boston
+C2448,Customer 449,Consumer,West,Los Angeles
+C2025,Customer 026,Consumer,West,Denver
+C2436,Customer 437,Consumer,East,New York
+C2132,Customer 133,Corporate,West,Denver
+C2367,Customer 368,Corporate,East,Philadelphia
+C2404,Customer 405,Home Office,West,Seattle
+C2314,Customer 315,Consumer,South,Nashville
+C2389,Customer 390,Home Office,East,Boston
+C2026,Customer 027,Consumer,East,New York
+C2104,Customer 105,Corporate,West,Los Angeles
+C2229,Customer 230,Consumer,East,Boston
+C2405,Customer 406,Home Office,East,Philadelphia
+C2249,Customer 250,Consumer,West,Seattle
+C2189,Customer 190,Consumer,South,Nashville
+C2370,Customer 371,Corporate,West,Los Angeles
+C2010,Customer 011,Consumer,East,New York
+C2011,Customer 012,Home Office,West,Seattle
+C2386,Customer 387,Corporate,Central,Chicago
+C2255,Customer 256,Corporate,East,Boston
+C2179,Customer 180,Corporate,Central,Houston
+C2447,Customer 448,Corporate,West,Los Angeles
+C2085,Customer 086,Consumer,West,Los Angeles
+C2005,Customer 006,Home Office,West,Los Angeles
+C2243,Customer 244,Corporate,East,Philadelphia
+C2169,Customer 170,Home Office,West,Los Angeles
+C2419,Customer 420,Home Office,West,Los Angeles
+C2008,Customer 009,Consumer,Central,Chicago
+C2108,Customer 109,Consumer,East,New York
+C2302,Customer 303,Corporate,West,Los Angeles
+C2384,Customer 385,Consumer,Central,Dallas
+C2098,Customer 099,Consumer,Central,Houston
+C2359,Customer 360,Corporate,South,Miami
+C2065,Customer 066,Corporate,West,Seattle
+C2417,Customer 418,Corporate,Central,Houston
+C2046,Customer 047,Consumer,East,Boston
+C2374,Customer 375,Consumer,South,Atlanta
+C2394,Customer 395,Consumer,West,Seattle
+C2303,Customer 304,Corporate,East,New York
+C2072,Customer 073,Home Office,West,Seattle
+C2170,Customer 171,Consumer,Central,Houston
+C2210,Customer 211,Corporate,West,Seattle
+C2406,Customer 407,Consumer,Central,Chicago
+C2299,Customer 300,Corporate,South,Atlanta
+C2205,Customer 206,Consumer,East,New York
+C2071,Customer 072,Consumer,East,New York
+C2154,Customer 155,Consumer,South,Nashville
+C2415,Customer 416,Consumer,South,Miami
+C2030,Customer 031,Corporate,East,Boston
+C2351,Customer 352,Consumer,East,New York
+C2100,Customer 101,Home Office,East,Boston
+C2045,Customer 046,Home Office,East,Boston
+C2089,Customer 090,Corporate,South,Miami
+C2332,Customer 333,Corporate,East,Boston
+C2119,Customer 120,Corporate,East,Boston
+C2058,Customer 059,Consumer,East,Boston
+C2245,Customer 246,Home Office,East,Philadelphia
+C2101,Customer 102,Corporate,West,Seattle
+C2282,Customer 283,Consumer,West,Los Angeles
+C2190,Customer 191,Home Office,Central,Dallas
+C2354,Customer 355,Consumer,West,Denver
+C2099,Customer 100,Home Office,East,Boston
+C2316,Customer 317,Consumer,West,Denver
+C2145,Customer 146,Consumer,West,Los Angeles
+C2280,Customer 281,Consumer,East,Philadelphia
+C2207,Customer 208,Corporate,West,Los Angeles
+C2149,Customer 150,Consumer,Central,Chicago
+C2236,Customer 237,Consumer,East,Boston
+C2122,Customer 123,Consumer,East,Philadelphia
+C2330,Customer 331,Corporate,West,Denver
+C2371,Customer 372,Consumer,East,Philadelphia
+C2418,Customer 419,Consumer,West,Los Angeles
+C2352,Customer 353,Corporate,South,Nashville
+C2353,Customer 354,Corporate,East,Boston
+C2097,Customer 098,Consumer,West,Denver
+C2197,Customer 198,Home Office,East,Philadelphia
+C2341,Customer 342,Home Office,East,Philadelphia
+C2192,Customer 193,Consumer,West,Los Angeles
+C2277,Customer 278,Corporate,West,Seattle
+C2286,Customer 287,Consumer,West,Denver
+C2001,Customer 002,Consumer,South,Miami
+C2113,Customer 114,Corporate,Central,Houston
+C2300,Customer 301,Corporate,West,Denver
+C2297,Customer 298,Home Office,East,Philadelphia
+C2117,Customer 118,Corporate,West,Seattle
+C2038,Customer 039,Consumer,East,New York
+C2130,Customer 131,Consumer,East,New York
+C2016,Customer 017,Corporate,Central,Chicago
+C2283,Customer 284,Consumer,East,Philadelphia
+C2403,Customer 404,Consumer,South,Miami
+C2163,Customer 164,Consumer,South,Nashville
+C2075,Customer 076,Consumer,East,New York
+C2047,Customer 048,Consumer,Central,Dallas
+C2383,Customer 384,Consumer,Central,Dallas
+C2305,Customer 306,Consumer,West,Los Angeles
+C2409,Customer 410,Home Office,East,New York
+C2222,Customer 223,Corporate,South,Miami
+C2294,Customer 295,Home Office,East,New York
+C2237,Customer 238,Corporate,South,Atlanta
+C2265,Customer 266,Consumer,West,Seattle
+C2087,Customer 088,Consumer,West,Seattle
+C2365,Customer 366,Consumer,South,Nashville
+C2153,Customer 154,Corporate,Central,Dallas
+C2040,Customer 041,Consumer,Central,Dallas
+C2208,Customer 209,Consumer,East,Philadelphia
+C2270,Customer 271,Consumer,East,New York
+C2251,Customer 252,Home Office,East,New York
+C2133,Customer 134,Consumer,East,Philadelphia
+C2268,Customer 269,Consumer,Central,Chicago
+C2121,Customer 122,Corporate,South,Miami
+C2381,Customer 382,Home Office,East,New York
+C2181,Customer 182,Home Office,South,Miami
+C2201,Customer 202,Home Office,South,Atlanta
+C2050,Customer 051,Consumer,Central,Chicago
+C2034,Customer 035,Consumer,West,Seattle
+C2292,Customer 293,Home Office,South,Nashville
+C2007,Customer 008,Corporate,East,Boston
+C2262,Customer 263,Consumer,Central,Chicago
+C2140,Customer 141,Consumer,South,Atlanta
+C2128,Customer 129,Consumer,South,Atlanta
+C2052,Customer 053,Corporate,South,Miami
+C2083,Customer 084,Consumer,Central,Houston
+C2017,Customer 018,Consumer,South,Atlanta
+C2288,Customer 289,Corporate,East,New York
+C2276,Customer 277,Consumer,West,Seattle
+C2139,Customer 140,Consumer,West,Los Angeles
+C2260,Customer 261,Consumer,South,Nashville
+C2344,Customer 345,Corporate,West,Seattle
+C2109,Customer 110,Home Office,East,Philadelphia
+C2449,Customer 450,Corporate,East,Boston
+C2358,Customer 359,Consumer,East,Philadelphia
+C2116,Customer 117,Corporate,Central,Chicago
+C2074,Customer 075,Consumer,West,Seattle
+C2281,Customer 282,Consumer,West,Los Angeles
+C2331,Customer 332,Consumer,South,Nashville
+C2397,Customer 398,Consumer,Central,Houston
+C2215,Customer 216,Corporate,Central,Chicago
+C2060,Customer 061,Corporate,West,Denver
+C2006,Customer 007,Corporate,South,Atlanta
+C2188,Customer 189,Corporate,Central,Chicago
+C2218,Customer 219,Home Office,West,Denver
+C2041,Customer 042,Home Office,Central,Chicago
+C2012,Customer 013,Corporate,South,Nashville
+C2142,Customer 143,Home Office,West,Denver
+C2032,Customer 033,Consumer,East,Boston
+C2240,Customer 241,Home Office,West,Los Angeles
+C2203,Customer 204,Consumer,West,Seattle
+C2444,Customer 445,Consumer,Central,Houston
+C2342,Customer 343,Home Office,East,Philadelphia
+C2126,Customer 127,Consumer,South,Miami
+C2035,Customer 036,Consumer,East,New York
+C2124,Customer 125,Consumer,South,Miami
+C2323,Customer 324,Corporate,South,Miami
+C2259,Customer 260,Corporate,East,Boston
+C2328,Customer 329,Corporate,Central,Chicago
+C2143,Customer 144,Corporate,East,New York
+C2055,Customer 056,Corporate,Central,Houston
+C2346,Customer 347,Home Office,West,Los Angeles
+C2399,Customer 400,Consumer,South,Atlanta
+C2319,Customer 320,Home Office,Central,Houston
+C2289,Customer 290,Consumer,East,New York
+C2310,Customer 311,Consumer,Central,Chicago
+C2056,Customer 057,Consumer,East,Boston
+C2199,Customer 200,Consumer,West,Los Angeles
+C2360,Customer 361,Home Office,West,Denver
+C2390,Customer 391,Corporate,West,Seattle
+C2348,Customer 349,Corporate,Central,Houston
+C2175,Customer 176,Consumer,East,New York
+C2437,Customer 438,Corporate,West,Los Angeles
+C2431,Customer 432,Corporate,Central,Chicago
+C2420,Customer 421,Corporate,Central,Houston
+C2067,Customer 068,Consumer,Central,Houston
+C2232,Customer 233,Home Office,West,Los Angeles
+C2307,Customer 308,Corporate,South,Atlanta
+C2309,Customer 310,Consumer,East,New York
+C2317,Customer 318,Corporate,West,Seattle
+C2073,Customer 074,Consumer,Central,Houston
+C2031,Customer 032,Home Office,West,Denver
+C2445,Customer 446,Corporate,South,Nashville
+C2094,Customer 095,Consumer,West,Los Angeles
+C2269,Customer 270,Consumer,South,Miami
+C2234,Customer 235,Home Office,Central,Houston
+C2373,Customer 374,Consumer,Central,Houston
+C2253,Customer 254,Consumer,South,Nashville
+C2318,Customer 319,Consumer,West,Seattle
+C2043,Customer 044,Consumer,East,Philadelphia
+C2049,Customer 050,Consumer,East,New York
+C2176,Customer 177,Consumer,Central,Houston
+C2287,Customer 288,Consumer,West,Seattle
+C2155,Customer 156,Corporate,Central,Dallas
+C2366,Customer 367,Corporate,South,Atlanta
+C2206,Customer 207,Consumer,South,Miami
+C2422,Customer 423,Consumer,South,Atlanta
+C2421,Customer 422,Consumer,West,Los Angeles
+C2156,Customer 157,Consumer,South,Miami
+C2435,Customer 436,Consumer,East,Philadelphia
+C2161,Customer 162,Home Office,Central,Houston
+C2090,Customer 091,Consumer,South,Atlanta
+C2326,Customer 327,Home Office,Central,Chicago
+C2327,Customer 328,Corporate,West,Seattle
+C2053,Customer 054,Corporate,East,New York
+C2357,Customer 358,Corporate,West,Seattle
+C2388,Customer 389,Consumer,East,Boston
+C2350,Customer 351,Corporate,Central,Chicago
+C2401,Customer 402,Home Office,West,Los Angeles
+C2195,Customer 196,Consumer,South,Atlanta
+C2134,Customer 135,Corporate,South,Atlanta
+C2216,Customer 217,Consumer,Central,Dallas
+C2164,Customer 165,Corporate,West,Denver
+C2160,Customer 161,Consumer,East,Philadelphia
+C2020,Customer 021,Corporate,East,New York
+C2168,Customer 169,Consumer,West,Denver
+C2223,Customer 224,Home Office,Central,Dallas
+C2407,Customer 408,Home Office,South,Nashville
+C2430,Customer 431,Home Office,East,Boston
+C2413,Customer 414,Home Office,East,New York
+C2432,Customer 433,Corporate,South,Nashville
+C2369,Customer 370,Home Office,West,Denver
+C2148,Customer 149,Consumer,South,Atlanta
+C2079,Customer 080,Corporate,East,New York
+C2061,Customer 062,Consumer,South,Atlanta
+C2147,Customer 148,Corporate,Central,Houston
+C2241,Customer 242,Corporate,South,Nashville
+C2150,Customer 151,Home Office,East,Philadelphia
+C2095,Customer 096,Corporate,East,Philadelphia
+C2014,Customer 015,Consumer,East,Philadelphia
+C2427,Customer 428,Home Office,East,Philadelphia
+C2428,Customer 429,Consumer,Central,Chicago
+C2393,Customer 394,Corporate,East,New York
+C2308,Customer 309,Consumer,West,Los Angeles
+C2059,Customer 060,Consumer,West,Denver
+C2372,Customer 373,Consumer,West,Denver
+C2267,Customer 268,Consumer,West,Denver
+C2019,Customer 020,Corporate,East,New York
+C2250,Customer 251,Corporate,West,Los Angeles
+C2424,Customer 425,Corporate,Central,Dallas
+C2264,Customer 265,Home Office,Central,Dallas
+C2115,Customer 116,Home Office,Central,Dallas
+C2433,Customer 434,Home Office,East,New York
+C2023,Customer 024,Home Office,West,Denver
+C2015,Customer 016,Consumer,Central,Chicago
+C2274,Customer 275,Corporate,West,Denver
+C2204,Customer 205,Consumer,South,Nashville
+C2029,Customer 030,Corporate,East,Philadelphia
+C2235,Customer 236,Home Office,East,Philadelphia
+C2324,Customer 325,Home Office,West,Denver
+C2438,Customer 439,Corporate,West,Seattle
+C2434,Customer 435,Consumer,West,Seattle
+C2221,Customer 222,Consumer,East,Boston
+C2172,Customer 173,Consumer,South,Nashville
+C2185,Customer 186,Corporate,West,Denver
+C2105,Customer 106,Corporate,West,Los Angeles
+C2334,Customer 335,Consumer,South,Miami
+C2385,Customer 386,Home Office,East,New York
+C2159,Customer 160,Corporate,East,New York
+C2337,Customer 338,Corporate,East,New York
+C2227,Customer 228,Corporate,East,Philadelphia
+C2411,Customer 412,Corporate,Central,Houston
+C2246,Customer 247,Corporate,Central,Dallas
+C2347,Customer 348,Consumer,West,Denver
+C2271,Customer 272,Consumer,East,Boston
+C2151,Customer 152,Home Office,Central,Dallas
+C2325,Customer 326,Corporate,South,Atlanta
+C2162,Customer 163,Consumer,South,Atlanta
+C2177,Customer 178,Home Office,West,Seattle
+C2184,Customer 185,Corporate,West,Seattle
+C2333,Customer 334,Home Office,Central,Dallas
+C2266,Customer 267,Consumer,East,Philadelphia
+C2402,Customer 403,Corporate,South,Atlanta
+C2171,Customer 172,Corporate,East,Philadelphia
+C2321,Customer 322,Consumer,East,Philadelphia
+C2298,Customer 299,Corporate,Central,Houston
+C2196,Customer 197,Corporate,West,Seattle
+C2343,Customer 344,Corporate,West,Seattle
+C2092,Customer 093,Consumer,South,Nashville
+C2425,Customer 426,Home Office,South,Miami
+C2077,Customer 078,Corporate,South,Nashville
+C2037,Customer 038,Consumer,West,Los Angeles
+C2013,Customer 014,Home Office,West,Seattle
+C2349,Customer 350,Consumer,Central,Houston
+C2082,Customer 083,Home Office,East,New York
+C2408,Customer 409,Consumer,East,New York
+C2410,Customer 411,Corporate,Central,Houston
+C2086,Customer 087,Corporate,East,Boston
+C2378,Customer 379,Consumer,South,Miami
+C2135,Customer 136,Consumer,Central,Chicago
+C2396,Customer 397,Home Office,East,New York
+C2044,Customer 045,Home Office,Central,Houston
+C2231,Customer 232,Consumer,West,Los Angeles
+C2340,Customer 341,Consumer,West,Denver
+C2329,Customer 330,Consumer,South,Atlanta
+C2320,Customer 321,Home Office,West,Denver
+C2200,Customer 201,Corporate,East,Philadelphia
+C2226,Customer 227,Consumer,South,Miami
+C2158,Customer 159,Corporate,Central,Dallas
+C2093,Customer 094,Consumer,South,Nashville
+C2111,Customer 112,Consumer,West,Denver
+C2301,Customer 302,Consumer,East,Philadelphia
+C2136,Customer 137,Home Office,West,Seattle
+C2009,Customer 010,Consumer,Central,Houston
+C2000,Customer 001,Corporate,West,Los Angeles
+C2278,Customer 279,Home Office,East,New York
+C2312,Customer 313,Consumer,West,Denver
+C2103,Customer 104,Home Office,South,Atlanta
+C2440,Customer 441,Home Office,East,New York
+C2062,Customer 063,Corporate,West,Denver
+C2042,Customer 043,Corporate,Central,Houston
+C2443,Customer 444,Consumer,West,Los Angeles
+C2141,Customer 142,Consumer,East,New York
+C2202,Customer 203,Corporate,Central,Dallas
+C2392,Customer 393,Corporate,East,New York
+C2362,Customer 363,Consumer,South,Miami
+C2230,Customer 231,Consumer,West,Seattle
+C2088,Customer 089,Consumer,West,Los Angeles
+C2261,Customer 262,Home Office,Central,Dallas
+C2380,Customer 381,Corporate,Central,Houston
+C2081,Customer 082,Consumer,Central,Chicago
+C2084,Customer 085,Consumer,West,Seattle
+C2125,Customer 126,Consumer,East,New York
+C2137,Customer 138,Consumer,East,Boston
+C2315,Customer 316,Consumer,West,Los Angeles
+C2304,Customer 305,Home Office,Central,Houston
+C2114,Customer 115,Consumer,Central,Chicago
+C2376,Customer 377,Home Office,East,New York
+C2068,Customer 069,Consumer,West,Los Angeles
+C2187,Customer 188,Consumer,Central,Chicago
+C2219,Customer 220,Consumer,East,Boston
+C2003,Customer 004,Corporate,West,Los Angeles
+C2198,Customer 199,Consumer,Central,Chicago
+C2355,Customer 356,Corporate,West,Seattle
+C2439,Customer 440,Corporate,Central,Houston
+C2167,Customer 168,Home Office,East,Boston
+C2254,Customer 255,Consumer,West,Denver
+C2224,Customer 225,Consumer,East,New York

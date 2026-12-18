@@ -1,0 +1,7 @@
+metric,value
+Raw rows,6425
+Duplicate rows removed,156
+Rows dropped (unrecoverable),1
+Clean rows,6268
+Missing cells before,718
+Missing cells after,0
